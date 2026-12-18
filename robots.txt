@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mhdwasimpm.github.io/sitemap.xml
